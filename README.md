@@ -1,7 +1,3 @@
-### Yassine Ait Talb
-
-Étudiant en L3 Informatique à CY Cergy Paris Université. Je cherche un stage de 2 à 4 mois à partir d'avril 2027.
-
 Je développe surtout en Java et en Python : serveurs TCP, application Android, bases de données PostgreSQL, tests JUnit. Côté réseau, j'ai déployé avec mon groupe un réseau d'entreprise complet sous FreeBSD.
 
 **Projets**
